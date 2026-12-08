@@ -17,4 +17,4 @@ Today I lead AI engineering for the AI Center of Excellence at a Fortune Global 
 
 **Stack:** Python · FastAPI · TypeScript/React · Azure AI Foundry · Azure Document Intelligence · Databricks · OpenAI API · Claude Code / Codex · Docker · Azure DevOps CI/CD · Power BI / DAX
 
-Open to remote roles in AI engineering, AI agents and technical leadership. → [LinkedIn](https://www.linkedin.com/in/giuliano-gobbi/)
+Open to remote roles in AI engineering, AI agents and technical leadership. → [Website](https://plammos.github.io) · [Resume (PDF)](https://plammos.github.io/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/giuliano-gobbi/)
